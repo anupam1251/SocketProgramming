@@ -4,3 +4,5 @@ project(serverClient)
 
 add_executable(serverExe server.cpp)
 add_executable(clientExe client.cpp)
+
+add_subdirectory(example1)
